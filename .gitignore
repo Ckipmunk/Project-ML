@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Datasets, model checkpoints, predictions, submissions, and training artifacts
+data/
+checkpoints/
+oof/
+preds/
+submissions/
+catboost_info/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
